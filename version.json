@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "2.9",
+  "versionCode": 25,
+  "versionName": "2.9.1",
   "url": "https://github.com/nokateam/noka_installer/raw/refs/heads/main/noka.apk",
-  "sha256": "a5bbe48fe35a07725a112a72063d6fec9b5d1ea9a7e9e499fde7b13ec6918f68"
+  "sha256": "e627cd6541b279869e9565dbcb51ba58f48456cae0b16322e253429ad6fa6a61"
 }
